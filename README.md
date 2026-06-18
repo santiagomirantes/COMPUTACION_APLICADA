@@ -1,3 +1,3 @@
-Bruno Calón
-Alejandro Tapia
+Bruno Calón,
+Alejandro Tapia,
 Santiago Mirantes
